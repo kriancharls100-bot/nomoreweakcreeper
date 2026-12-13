@@ -2,6 +2,6 @@
 
 Minecraft Java 1.21.1 / NeoForge 21.1.209 / Java 21.
 
-Build with `gradle build`; the mod jar is produced in `build/libs/`.
+Source archive: `NoMoreWeakCreeper-1.21.1-source.zip`.
 
-See the project source and GitHub Actions build workflow.
+Build with `gradle build`; the mod jar is produced in `build/libs/`.
