@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="nomoreweakcreeper"
+version="1.0.0"
+displayName="No More Weak Creeper"
+description='''Creepers with massive, cinematic explosions and sharper senses.'''
+
+[[mixins]]
+config="nomoreweakcreeper.mixins.json"
+
+[[dependencies.nomoreweakcreeper]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nomoreweakcreeper]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
