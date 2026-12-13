@@ -1,8 +1,56 @@
 {
-  "blast":{"sounds":[{"name":"nomoreweakcreeper:blast","preload":true}],"subtitle":"subtitles.nomoreweakcreeper.blast"},
-  "blast_far":{"sounds":[{"name":"nomoreweakcreeper:blast_far","preload":true}],"subtitle":"subtitles.nomoreweakcreeper.blast_far"},
-  "rumble":{"sounds":[{"name":"nomoreweakcreeper:rumble","preload":false}],"subtitle":"subtitles.nomoreweakcreeper.rumble"},
-  "debris":{"sounds":[{"name":"nomoreweakcreeper:debris","preload":false}],"subtitle":"subtitles.nomoreweakcreeper.debris"},
-  "aftershock":{"sounds":[{"name":"nomoreweakcreeper:aftershock","preload":false}],"subtitle":"subtitles.nomoreweakcreeper.aftershock"},
-  "silent":{"sounds":[{"name":"nomoreweakcreeper:silent","preload":false}]}
+  "blast": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.nomoreweakcreeper.blast"
+  },
+  "blast_far": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.nomoreweakcreeper.blast_far"
+  },
+  "rumble": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_boom",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.nomoreweakcreeper.rumble"
+  },
+  "debris": {
+    "sounds": [
+      {
+        "name": "minecraft:block.stone.break",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.nomoreweakcreeper.debris"
+  },
+  "aftershock": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.nomoreweakcreeper.aftershock"
+  },
+  "silent": {
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.hat",
+        "type": "event",
+        "volume": 0
+      }
+    ]
+  }
 }
